@@ -1,23 +1,9 @@
 import { WhatsAppButton } from "./components/Buttons";
-import { Card, IconType } from "./components/Cards"
+import { Card } from "./components/Cards"
 import BgLogo from './assets/bg_logo.svg'
+import { cardsContents } from './constants/cardsContent';
 
 function App() {
-  const cardsContents: { icon: IconType; content: string }[] = [
-    {
-      icon: 'correntes',
-      content: 'CORRENTES E PULSEIRAS'
-    },
-    {
-      icon: 'aliancas',
-      content: 'ANÉIS, MOEDAS E PINGENTES'
-    },
-    {
-      icon: 'brincos',
-      content: 'BRINCOS, PEÇAS SEM PAR'
-    }
-  ]
-
   return (
     <div className="min-h-screen bg-green md:bg-[url('./assets/bg-img.png')] bg-cover bg-center flex items-center justify-center p-4">
       <div className="bg-white/15 backdrop-blur-[42px] rounded-3xl p-8 max-w-2xl w-full">
