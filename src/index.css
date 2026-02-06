@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Dream Avenue";
+  src: url("./assets/Dream-Avenua-Font.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+@theme {
+  --font-heading: "Dream Avenue", sans-serif;
+  --color-gold: #D1A74D;
+  --color-green: #142917E5;
+  --color-light-green: #7A9287;
+  --color-white: #F7F7F7;
+  --color-wpp-green: #44AD3A;
+}
