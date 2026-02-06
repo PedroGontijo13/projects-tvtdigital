@@ -18,28 +18,30 @@ function App() {
   ]
 
   return (
-    <div className="bg-green backdrop-blur-2xl">
-      <div className='text-gold font-heading font-light text-[46px] leading-none text-center'>
-        Eco Gold
-      </div>
-      <div className="py-4">
-        <p className="text-gold font-light text-[36px] leading-none text-center uppercase">
-          Transforme suas joias em DINHEIRO AINDA HOJE
-        </p>
-      </div>
-      <div className="py-4">
-        <p className="text-white font-light text-[24px] leading-none text-center uppercase">
-          O QUE COMPRAMOS
-        </p>
-        <div className="flex flex-col">
-          {
-            cardsContents.map((card, index) => (
-              <Card key={index} icon={card.icon} description={card.content} />
-            ))
-          }
+    <div className="min-h-screen bg-green md:bg-[url('./assets/bg-img.png')] bg-cover bg-center flex items-center justify-center p-4">
+      <div className="bg-white/30 backdrop-blur-[42px] rounded-3xl p-8 max-w-2xl w-full">
+        <div className='text-gold font-heading font-light text-[46px] leading-none text-center'>
+          Eco Gold
         </div>
-        <div>
-          <WhatsAppButton />
+        <div className="py-4">
+          <p className="text-gold font-light text-[36px] leading-none text-center uppercase">
+            Transforme suas joias em DINHEIRO AINDA HOJE
+          </p>
+        </div>
+        <div className="py-4">
+          <p className="text-white font-light text-[24px] leading-none text-center uppercase">
+            O QUE COMPRAMOS
+          </p>
+          <div className="flex flex-col">
+            {
+              cardsContents.map((card, index) => (
+                <Card key={index} icon={card.icon} description={card.content} />
+              ))
+            }
+          </div>
+          <div>
+            <WhatsAppButton />
+          </div>
         </div>
       </div>
     </div>
